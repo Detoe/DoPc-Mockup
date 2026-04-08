@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rationel AURAPLUS | Clean Product Record Mockup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            background: '#f4faff',
+            surface: '#ffffff',
+            surface2: '#e6f6ff',
+            surface3: '#ceedfd',
+            ink: '#001f2a',
+            muted: '#4e6874',
+            primary: '#003866',
+            primary2: '#1f4f82',
+            accent: '#00565e',
+            line: '#c2c6d0'
+          },
+          fontFamily: {
+            headline: ['Public Sans', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 12px 40px rgba(0,31,42,0.08)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    html { scroll-behavior: smooth; }
+    body { min-height: 100dvh; }
+    .glass-header {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="bg-background text-ink font-body min-h-screen pb-24">
+  <header class="fixed top-0 w-full z-50 bg-background/90 glass-header shadow-soft">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-primary" style="font-variation-settings:'FILL' 1;">verified</span>
+        <div>
+          <div class="font-headline font-black tracking-tight text-primary text-lg">Product Record Mockup</div>
+          <div class="text-xs text-muted">Source-declared information only</div>
+        </div>
+      </div>
+      <div class="hidden sm:flex items-center gap-2 text-sm">
+        <a href="#product" class="px-3 py-2 rounded-xl hover:bg-surface2">Product</a>
+        <a href="#performance" class="px-3 py-2 rounded-xl hover:bg-surface2">Performance</a>
+        <a href="#environment" class="px-3 py-2 rounded-xl hover:bg-surface2">Environment</a>
+        <a href="#documents" class="px-3 py-2 rounded-xl hover:bg-surface2">Documents</a>
+      </div>
+    </div>
+    <div class="h-px bg-primary/10"></div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 pt-24">
+    <section id="product" class="py-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-8">
+          <div class="flex flex-wrap items-center gap-3 mb-5">
+            <span class="px-3 py-1 rounded-full bg-primary text-white text-[10px] font-bold uppercase tracking-[0.2em]">Rationel</span>
+            <span class="px-3 py-1 rounded-full bg-surface2 text-primary text-[10px] font-bold uppercase tracking-[0.2em]">Triple-glazed</span>
+            <span class="px-3 py-1 rounded-full bg-surface2 text-primary text-[10px] font-bold uppercase tracking-[0.2em]">Top-guided window</span>
+          </div>
+          <h1 class="font-headline font-extrabold text-5xl lg:text-7xl tracking-tight text-primary leading-none mb-5">Rationel AURAPLUS</h1>
+          <p class="text-lg lg:text-xl text-muted max-w-4xl leading-relaxed mb-6">
+            Wood/aluminium top-guided outward-opening window with triple glazing. This mockup presents information directly reflected in the attached Declaration of Performance and Environmental Product Declaration.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+            <div class="bg-surface rounded-3xl border border-primary/5 p-5">
+              <div class="text-[10px] uppercase tracking-[0.18em] font-bold text-muted mb-1">DoP number</div>
+              <div class="font-mono text-primary font-bold">W-EW-20250201</div>
+            </div>
+            <div class="bg-surface rounded-3xl border border-primary/5 p-5">
+              <div class="text-[10px] uppercase tracking-[0.18em] font-bold text-muted mb-1">EPD registration</div>
+              <div class="font-mono text-primary font-bold">S-P-07597</div>
+            </div>
+            <div class="bg-surface rounded-3xl border border-primary/5 p-5">
+              <div class="text-[10px] uppercase tracking-[0.18em] font-bold text-muted mb-1">Product family</div>
+              <div class="font-semibold text-ink">AURAPLUS, 3-lags rude</div>
+            </div>
+            <div class="bg-surface rounded-3xl border border-primary/5 p-5">
+              <div class="text-[10px] uppercase tracking-[0.18em] font-bold text-muted mb-1">Opening function</div>
+              <div class="font-semibold text-ink">TGO — topstyret vindue</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4">
+          <div class="h-full rounded-[28px] overflow-hidden shadow-soft bg-gradient-to-br from-surface3 to-surface">
+            <div class="p-6 border-b border-primary/10 flex items-center justify-between">
+              <div>
+                <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted">Product card</div>
+                <div class="text-xl font-headline font-bold text-primary">Top-guided triple-glazed window</div>
+              </div>
+              <span class="material-symbols-outlined text-primary text-3xl">window</span>
+            </div>
+            <div class="p-6">
+              <div class="aspect-[4/3] rounded-3xl bg-primary/5 border border-primary/10 flex items-center justify-center overflow-hidden">
+                <img src="https://www.rationel.dk/wp-content/uploads/2019/05/1.ModerneProduktserie_updated.webp" alt="Rationel AURAPLUS window" class="w-full h-full object-cover" loading="lazy"/>
+              </div>
+              <div class="grid grid-cols-2 gap-3 mt-4 text-sm">
+                <div class="rounded-2xl bg-white/80 p-4 border border-primary/5">
+                  <div class="text-muted text-xs uppercase tracking-wider font-bold mb-1">Sales Order</div>
+                  <div class="font-semibold">7084543</div>
+                </div>
+                <div class="rounded-2xl bg-white/80 p-4 border border-primary/5">
+                  <div class="text-muted text-xs uppercase tracking-wider font-bold mb-1">Intended use</div>
+                  <div class="font-semibold">Residential & commercial</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+      <div class="rounded-[28px] bg-primary text-white p-7 flex flex-col justify-between">
+        <div>
+          <span class="material-symbols-outlined text-4xl mb-5">thermostat</span>
+          <div class="font-headline font-bold text-xl">Thermal transmittance</div>
+          <div class="text-white/70 text-xs uppercase tracking-[0.18em] mt-1">DoP 4.12</div>
+        </div>
+        <div class="mt-8">
+          <div class="text-5xl font-headline font-black tracking-tight">0,77</div>
+          <div class="text-sm font-semibold uppercase tracking-[0.18em] text-white/80">W/m²K</div>
+        </div>
+      </div>
+
+      <div class="rounded-[28px] bg-surface p-7 border border-primary/5 flex flex-col justify-between">
+        <div>
+          <span class="material-symbols-outlined text-primary text-4xl mb-5">wb_sunny</span>
+          <div class="font-headline font-bold text-xl text-primary">Solar properties</div>
+          <div class="text-muted text-xs uppercase tracking-[0.18em] mt-1">DoP 4.13</div>
+        </div>
+        <div class="mt-8">
+          <div class="text-4xl font-headline font-black tracking-tight text-primary">g 0,53</div>
+          <div class="text-sm font-semibold text-muted">LT 0,74</div>
+        </div>
+      </div>
+
+      <div class="rounded-[28px] bg-surface p-7 border border-primary/5 flex flex-col justify-between">
+        <div>
+          <span class="material-symbols-outlined text-primary text-4xl mb-5">air</span>
+          <div class="font-headline font-bold text-xl text-primary">Air permeability</div>
+          <div class="text-muted text-xs uppercase tracking-[0.18em] mt-1">DoP 4.14</div>
+        </div>
+        <div class="mt-8">
+          <div class="text-4xl font-headline font-black tracking-tight text-primary">Class 4</div>
+          <div class="text-sm font-semibold text-muted">±600 Pa</div>
+        </div>
+      </div>
+
+      <div class="rounded-[28px] bg-surface p-7 border border-primary/5 flex flex-col justify-between">
+        <div>
+          <span class="material-symbols-outlined text-primary text-4xl mb-5">co2</span>
+          <div class="font-headline font-bold text-xl text-primary">GWP-total</div>
+          <div class="text-muted text-xs uppercase tracking-[0.18em] mt-1">EPD A1–A3 per 1 m²</div>
+        </div>
+        <div class="mt-8">
+          <div class="text-4xl font-headline font-black tracking-tight text-primary">40,1</div>
+          <div class="text-sm font-semibold text-muted">kg CO₂e</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="performance" class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+      <div class="lg:col-span-7 rounded-[30px] bg-surface2 p-8">
+        <div class="flex items-start justify-between gap-4 mb-8">
+          <div>
+            <h2 class="font-headline font-extrabold text-3xl tracking-tight text-primary">Product and conformity basis</h2>
+            <p class="text-muted mt-2 max-w-3xl">Values and references shown here are taken from the attached signed DoP and verified EPD.</p>
+          </div>
+          <span class="material-symbols-outlined text-primary text-4xl">gavel</span>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4">
+          <div class="bg-white rounded-3xl p-5 border border-primary/5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Harmonised standard</div>
+            <div class="font-semibold text-ink">EN 14351-1:2006 +A2:2016</div>
+          </div>
+          <div class="bg-white rounded-3xl p-5 border border-primary/5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">AVCP system</div>
+            <div class="font-semibold text-ink">System 3</div>
+          </div>
+          <div class="bg-white rounded-3xl p-5 border border-primary/5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Manufacturer</div>
+            <div class="font-semibold text-ink">DOVISTA A/S</div>
+            <div class="text-sm text-muted mt-1">Bygholm Søpark 21D, 8700 Horsens, Denmark</div>
+          </div>
+          <div class="bg-white rounded-3xl p-5 border border-primary/5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Intended use</div>
+            <div class="font-semibold text-ink">Residential and commercial buildings</div>
+          </div>
+          <div class="bg-white rounded-3xl p-5 border border-primary/5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Notified body — product testing</div>
+            <div class="font-semibold text-ink">NB 1235 · Danish Technological Institute</div>
+          </div>
+          <div class="bg-white rounded-3xl p-5 border border-primary/5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Notified body — acoustic testing</div>
+            <div class="font-semibold text-ink">NB 0402 · RISE Research Institutes of Sweden</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 rounded-[30px] bg-surface p-8 border border-primary/5">
+        <div class="flex items-start justify-between gap-4 mb-6">
+          <div>
+            <h2 class="font-headline font-extrabold text-3xl tracking-tight text-primary">Declared performance</h2>
+            <p class="text-muted mt-2">Values shown for TGO, the top-guided window in the Rationel AURAPLUS 3-layer DoP.</p>
+          </div>
+          <span class="material-symbols-outlined text-primary text-4xl">settings_input_component</span>
+        </div>
+        <div class="space-y-5">
+          <div class="flex items-center justify-between gap-4 pb-4 border-b border-primary/10">
+            <div>
+              <div class="font-semibold text-ink">Resistance to wind load</div>
+              <div class="text-sm text-muted">EN 12210:2016 / EN 12211:2016</div>
+            </div>
+            <div class="text-right font-headline font-black text-2xl text-primary">Class C4 <span class="text-sm font-semibold text-muted">1,600 Pa</span></div>
+          </div>
+          <div class="flex items-center justify-between gap-4 pb-4 border-b border-primary/10">
+            <div>
+              <div class="font-semibold text-ink">Water tightness</div>
+              <div class="text-sm text-muted">EN 12208:2016 / EN 1027:2016</div>
+            </div>
+            <div class="text-right font-headline font-black text-2xl text-primary">Class 9A <span class="text-sm font-semibold text-muted">600 Pa</span></div>
+          </div>
+          <div class="flex items-center justify-between gap-4 pb-4 border-b border-primary/10">
+            <div>
+              <div class="font-semibold text-ink">Load-bearing capacity of safety devices</div>
+              <div class="text-sm text-muted">EN 14609:2003</div>
+            </div>
+            <div class="text-right font-headline font-black text-2xl text-primary">350 N / 60 s <span class="text-sm font-semibold text-muted">optional</span></div>
+          </div>
+          <div class="flex items-center justify-between gap-4 pb-4 border-b border-primary/10">
+            <div>
+              <div class="font-semibold text-ink">Acoustic performance</div>
+              <div class="text-sm text-muted">Glazing-dependent values stated in the DoP</div>
+            </div>
+            <div class="text-right font-headline font-black text-2xl text-primary">Rw 33–44 dB</div>
+          </div>
+          <div class="flex items-center justify-between gap-4">
+            <div>
+              <div class="font-semibold text-ink">Dangerous substances</div>
+              <div class="text-sm text-muted">DoP 4.6</div>
+            </div>
+            <div class="text-right font-headline font-black text-2xl text-primary">None</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="environment" class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+      <div class="lg:col-span-8 rounded-[30px] bg-surface p-8 border border-primary/5">
+        <div class="flex items-start justify-between gap-4 mb-8">
+          <div>
+            <h2 class="font-headline font-extrabold text-3xl tracking-tight text-primary">Environmental declaration snapshot</h2>
+            <p class="text-muted mt-2">Declared unit: 1 m² window. System boundary: A1–A3 + A5 + C1–C4 + D.</p>
+          </div>
+          <span class="material-symbols-outlined text-primary text-4xl">eco</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="text-left border-b border-primary/10">
+                <th class="py-3 pr-4 font-bold text-muted uppercase tracking-[0.18em] text-xs">Indicator</th>
+                <th class="py-3 px-4 font-bold text-muted uppercase tracking-[0.18em] text-xs">A1–A3</th>
+                <th class="py-3 px-4 font-bold text-muted uppercase tracking-[0.18em] text-xs">A5</th>
+                <th class="py-3 px-4 font-bold text-muted uppercase tracking-[0.18em] text-xs">C2</th>
+                <th class="py-3 px-4 font-bold text-muted uppercase tracking-[0.18em] text-xs">C3</th>
+                <th class="py-3 px-4 font-bold text-muted uppercase tracking-[0.18em] text-xs">C4</th>
+                <th class="py-3 pl-4 font-bold text-muted uppercase tracking-[0.18em] text-xs">D</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-primary/5">
+                <td class="py-4 pr-4 font-semibold">GWP-total [kg CO₂e]</td>
+                <td class="py-4 px-4">40,1</td>
+                <td class="py-4 px-4">3,42</td>
+                <td class="py-4 px-4">0,587</td>
+                <td class="py-4 px-4">24,0</td>
+                <td class="py-4 px-4">1,31</td>
+                <td class="py-4 pl-4">−22,9</td>
+              </tr>
+              <tr class="border-b border-primary/5">
+                <td class="py-4 pr-4 font-semibold">GWP-GHG [kg CO₂e]</td>
+                <td class="py-4 px-4">65,9</td>
+                <td class="py-4 px-4">0,028</td>
+                <td class="py-4 px-4">0,580</td>
+                <td class="py-4 px-4">0,275</td>
+                <td class="py-4 px-4">0,070</td>
+                <td class="py-4 pl-4">−24,8</td>
+              </tr>
+              <tr class="border-b border-primary/5">
+                <td class="py-4 pr-4 font-semibold">PERE [MJ]</td>
+                <td class="py-4 px-4">664</td>
+                <td class="py-4 px-4">0,006</td>
+                <td class="py-4 px-4">0,125</td>
+                <td class="py-4 px-4">0,141</td>
+                <td class="py-4 px-4">0,047</td>
+                <td class="py-4 pl-4">55,1</td>
+              </tr>
+              <tr>
+                <td class="py-4 pr-4 font-semibold">PENRE [MJ]</td>
+                <td class="py-4 px-4">1,080</td>
+                <td class="py-4 px-4">0,477</td>
+                <td class="py-4 px-4">9,39</td>
+                <td class="py-4 px-4">2,05</td>
+                <td class="py-4 px-4">2,47</td>
+                <td class="py-4 pl-4">−345</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 space-y-6">
+        <div class="rounded-[30px] bg-primary text-white p-8">
+          <div class="font-headline font-bold text-2xl mb-2">EPD scope</div>
+          <p class="text-white/80 text-sm leading-relaxed">The International EPD System. EN 15804 and c-PCR-007 for windows and doors. Publication date 2023-02-10, revision date 2023-09-13, valid until 2028-02-10.</p>
+        </div>
+
+        <div class="rounded-[30px] bg-surface2 p-8">
+          <div class="font-headline font-bold text-2xl text-primary mb-4">Content information per 1 m²</div>
+          <div class="space-y-3 text-sm">
+            <div class="flex justify-between gap-4"><span>Insulated glass unit</span><strong>22,07 kg</strong></div>
+            <div class="flex justify-between gap-4"><span>Wood</span><strong>10,13 kg</strong></div>
+            <div class="flex justify-between gap-4"><span>Steel & metals</span><strong>1,48 kg</strong></div>
+            <div class="flex justify-between gap-4"><span>Aluminium</span><strong>1,52 kg</strong></div>
+            <div class="flex justify-between gap-4"><span>Paint</span><strong>1,15 kg</strong></div>
+            <div class="flex justify-between gap-4"><span>EPDM</span><strong>0,36 kg</strong></div>
+            <div class="flex justify-between gap-4"><span>Sealant and glue</span><strong>0,08 kg</strong></div>
+            <div class="pt-3 mt-3 border-t border-primary/10 flex justify-between gap-4 font-semibold"><span>Total product mass</span><strong>36,80 kg</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+      <div class="lg:col-span-5 rounded-[30px] bg-surface2 p-8">
+        <div class="flex items-start justify-between gap-4 mb-6">
+          <div>
+            <h2 class="font-headline font-extrabold text-3xl tracking-tight text-primary">End-of-life assumptions</h2>
+            <p class="text-muted mt-2">Scenario values stated in the EPD for modules C and D.</p>
+          </div>
+          <span class="material-symbols-outlined text-primary text-4xl">recycling</span>
+        </div>
+        <div class="space-y-4 text-sm leading-relaxed">
+          <div class="bg-white rounded-2xl p-4 border border-primary/5"><strong>Glass cassette:</strong> 70% assumed to landfill treatment and 30% to material recycling after collection and sorting.</div>
+          <div class="bg-white rounded-2xl p-4 border border-primary/5"><strong>Aluminium, steel and zinc:</strong> 95% assumed to treatment and sorting for recycling, 5% to landfill.</div>
+          <div class="bg-white rounded-2xl p-4 border border-primary/5"><strong>Wood frame:</strong> 95% assumed to treatment, 5% to landfill.</div>
+          <div class="bg-white rounded-2xl p-4 border border-primary/5"><strong>Transport:</strong> 50 km from demolition site to municipal waste collection and sorting station, with EURO V trucks assumed for A2 and C2.</div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 rounded-[30px] bg-surface p-8 border border-primary/5">
+        <div class="flex items-start justify-between gap-4 mb-6">
+          <div>
+            <h2 class="font-headline font-extrabold text-3xl tracking-tight text-primary">Product fields not stated in attached documents</h2>
+            <p class="text-muted mt-2">Left blank in this mockup rather than inferred.</p>
+          </div>
+          <span class="material-symbols-outlined text-primary text-4xl">fact_check</span>
+        </div>
+        <div class="grid md:grid-cols-2 gap-4 text-sm leading-relaxed">
+          <div class="rounded-2xl bg-surface2 p-5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Unique product identifier</div>
+            <div class="font-semibold text-ink">Not stated</div>
+          </div>
+          <div class="rounded-2xl bg-surface2 p-5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">GTIN / EAN</div>
+            <div class="font-semibold text-ink">Not stated</div>
+          </div>
+          <div class="rounded-2xl bg-surface2 p-5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Order-specific configuration code</div>
+            <div class="font-semibold text-ink">Not stated</div>
+          </div>
+          <div class="rounded-2xl bg-surface2 p-5">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Commercial product image</div>
+            <div class="font-semibold text-ink">Illustrative placeholder used</div>
+          </div>
+          <div class="rounded-2xl bg-surface2 p-5 md:col-span-2">
+            <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Acoustic value note</div>
+            <div class="font-semibold text-ink">The DoP states glazing-dependent acoustic values; this mockup therefore shows the reported range rather than a single selected value.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="documents" class="rounded-[32px] bg-surface p-8 border border-primary/5 mb-12">
+      <div class="flex items-start justify-between gap-4 mb-8">
+        <div>
+          <h2 class="font-headline font-extrabold text-3xl tracking-tight text-primary">Source documents</h2>
+          <p class="text-muted mt-2">These PDFs remain the governing source documents behind this mockup.</p>
+        </div>
+        <span class="material-symbols-outlined text-primary text-4xl">description</span>
+      </div>
+      <div class="grid md:grid-cols-2 gap-5">
+        <a href="W-EW20250201_DK_signed.pdf" class="group rounded-3xl bg-surface2 p-6 hover:bg-surface3 transition-colors border border-primary/5">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Declaration of Performance</div>
+              <div class="font-headline font-bold text-2xl text-primary">Rationel AURAPLUS · 3-lags rude</div>
+              <div class="text-sm text-muted mt-2">DoP no. W-EW-20250201</div>
+            </div>
+            <span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+        </a>
+        <a href="EPD-S-P-07597_AURAPLUS_FORMAPLUS-Top-guided-Rationel_2023_09_14_v5.pdf" class="group rounded-3xl bg-surface2 p-6 hover:bg-surface3 transition-colors border border-primary/5">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <div class="text-xs uppercase tracking-[0.18em] font-bold text-muted mb-2">Environmental Product Declaration</div>
+              <div class="font-headline font-bold text-2xl text-primary">AURAPLUS / FORMAPLUS — top-guided window</div>
+              <div class="text-sm text-muted mt-2">EPD registration S-P-07597</div>
+            </div>
+            <span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <nav class="fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur border-t border-primary/10 z-50">
+    <div class="max-w-7xl mx-auto flex justify-around items-center px-4 py-3 text-xs uppercase tracking-[0.18em]">
+      <a href="#product" class="flex flex-col items-center gap-1 text-primary font-bold">
+        <span class="material-symbols-outlined">window</span>
+        <span>Product</span>
+      </a>
+      <a href="#performance" class="flex flex-col items-center gap-1 text-muted hover:text-primary transition-colors">
+        <span class="material-symbols-outlined">gavel</span>
+        <span>Performance</span>
+      </a>
+      <a href="#environment" class="flex flex-col items-center gap-1 text-muted hover:text-primary transition-colors">
+        <span class="material-symbols-outlined">eco</span>
+        <span>Environment</span>
+      </a>
+      <a href="#documents" class="flex flex-col items-center gap-1 text-muted hover:text-primary transition-colors">
+        <span class="material-symbols-outlined">description</span>
+        <span>Documents</span>
+      </a>
+    </div>
+  </nav>
+</body>
+</html>
